@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /data/
+Disallow: /music/
+Allow: /api/share-image.php
+Allow: /api/art.php
+
+Sitemap: https://topolify.ir/sitemap.php
